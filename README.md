@@ -9,11 +9,11 @@
 Non / very mild / mild / moderate demented slices. Imbalanced in the original data.
 
 ## What this project tries to beat
-Class imbalance and augmented copies inflate public results. This project trains only on the ORIGINAL images (augmented folder excluded to avoid leaked copies), with class-weighted loss, balanced sampling and macro metrics.
+Class imbalance and augmented copies inflate public results. This project trains only on the ORIGINAL images (augmented folder excluded to avoid leaked copies), with balanced sampling and macro metrics. The files carry no patient ID, so the split is by image and slices from one patient may appear in both train and test.
 
 ## Method
 - Backbone: `convnext_small.fb_in22k_ft_in1k` (configurable), AdamW + cosine schedule, AMP, EMA weights, flip test-time augmentation.
-- Leakage-aware splitting with a fixed 15% held-out test set that is never used for model selection.
+- Image-level split with a fixed 15% held-out test set that is never used for model selection.
 - Honest baseline: `--baseline` trains a plain ResNet50 on the **identical split**.
 - Explainability: Grad-CAM overlays (classification) / prediction overlays (segmentation).
 
