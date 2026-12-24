@@ -1,0 +1,195 @@
+{
+  "history": [
+    [
+      {
+        "epoch": 1,
+        "train_loss": 1.1404664126231516,
+        "val_score": 0.18575805322128852
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.8915394703261286,
+        "val_score": 0.17885315295955156
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.7752006512751682,
+        "val_score": 0.21193468005915095
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.678353599507174,
+        "val_score": 0.47385457239240364
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6058363601458159,
+        "val_score": 0.6296238046108175
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.5341587579078811,
+        "val_score": 0.7134241620656038
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.4834747702526532,
+        "val_score": 0.7806602443035688
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.462001813187016,
+        "val_score": 0.8460855015866722
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.4345478325439014,
+        "val_score": 0.8953868672588875
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.4210440615098253,
+        "val_score": 0.9189523529442734
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.39150530078428253,
+        "val_score": 0.9383829662940453
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.3968957521074967,
+        "val_score": 0.9536234688383362
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.3785641474260701,
+        "val_score": 0.9652918052911748
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.36512303395236995,
+        "val_score": 0.9738131729268362
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.3645272597992163,
+        "val_score": 0.9775447709350085
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.3626527612586673,
+        "val_score": 0.9794272696913315
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.35860432545058163,
+        "val_score": 0.9831004785574665
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.3592299353733337,
+        "val_score": 0.9848951312788325
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.35594855731339764,
+        "val_score": 0.9848951312788325
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.3570291590776375,
+        "val_score": 0.9881196234388256
+      }
+    ]
+  ],
+  "name": "08_alzheimer_mri",
+  "task": "classification",
+  "classes": [
+    "MildDemented",
+    "ModerateDemented",
+    "NonDemented",
+    "VeryMildDemented"
+  ],
+  "model": "convnext_small.fb_in22k_ft_in1k",
+  "img_size": 256,
+  "folds": 1,
+  "val_best": [
+    0.9881196234388256
+  ],
+  "n_train_val": 5440,
+  "n_test": 960,
+  "test": {
+    "accuracy": 0.98125,
+    "balanced_accuracy": 0.9879408759772565,
+    "macro_f1": 0.9874063708617082,
+    "kappa": 0.969196103877583,
+    "n": 960,
+    "auc": 0.9991448290389314,
+    "confusion_matrix": [
+      [
+        133,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        469,
+        10
+      ],
+      [
+        0,
+        0,
+        6,
+        330
+      ]
+    ],
+    "report": {
+      "MildDemented": {
+        "precision": 0.9925373134328358,
+        "recall": 0.9925373134328358,
+        "f1-score": 0.9925373134328358,
+        "support": 134.0
+      },
+      "ModerateDemented": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "NonDemented": {
+        "precision": 0.9873684210526316,
+        "recall": 0.9770833333333333,
+        "f1-score": 0.9821989528795811,
+        "support": 480.0
+      },
+      "VeryMildDemented": {
+        "precision": 0.967741935483871,
+        "recall": 0.9821428571428571,
+        "f1-score": 0.9748892171344166,
+        "support": 336.0
+      },
+      "accuracy": 0.98125,
+      "macro avg": {
+        "precision": 0.9869119174923345,
+        "recall": 0.9879408759772565,
+        "f1-score": 0.9874063708617082,
+        "support": 960.0
+      },
+      "weighted avg": {
+        "precision": 0.981352221279004,
+        "recall": 0.98125,
+        "f1-score": 0.9812690357701698,
+        "support": 960.0
+      }
+    }
+  }
+}

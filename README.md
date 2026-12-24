@@ -19,8 +19,21 @@ Class imbalance and augmented copies inflate public results. This project trains
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50 | _not run yet_ |
+| **ours** | convnext_small.fb_in22k_ft_in1k | auc=0.9991, accuracy=0.9812, macro_f1=0.9874, balanced_accuracy=0.9879 |
+
+![confusion.png](results/08_alzheimer_mri/confusion.png)
+![roc.png](results/08_alzheimer_mri/roc.png)
+![curves.png](results/08_alzheimer_mri/curves.png)
+![gradcam.png](results/08_alzheimer_mri/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: 960 images, ConvNeXt-Small with a balanced sampler (no class-weighted loss on top, which earlier caused a failed 44% run). **No ResNet50 baseline was run in this session, so there is no like-for-like comparison here.** The dataset has no patient identifiers, so the split is by image and slices from one patient may appear in both train and test; the scores are probably optimistic. The Moderate class has only 10 test images.
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).
