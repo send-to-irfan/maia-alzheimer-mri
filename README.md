@@ -1,6 +1,6 @@
 # Alzheimer's Disease Staging from MRI
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-alzheimer-mri/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/alzheimer-mri/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** MRI
 **Dataset:** [uraninjo/augmented-alzheimer-mri-dataset](https://www.kaggle.com/datasets/uraninjo/augmented-alzheimer-mri-dataset)
